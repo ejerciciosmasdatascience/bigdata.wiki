@@ -11,8 +11,8 @@
 3. Definir un scrum master
 
 ### Cuentan con: 
-10 Monedas
-3 hojas de papel
+* 10 Monedas
+* 3 hojas de papel
 
 ### El reto es:
 Cada miembro del grupo tiene quedar darle la vuelta a 10 monedas en el menor tiempo posible
@@ -27,8 +27,8 @@ Cada miembro del grupo tiene quedar darle la vuelta a 10 monedas en el menor tie
 3. Definir un scrum master
 
 ### Cuentan con: 
-Muchos dulces
-3 hojas de papel
+* Muchos dulces
+* 3 hojas de papel
 
 ### El reto es:
 Los dulces deben pasar por todos los integrantes del equipo e el menor tiempo posible
@@ -44,11 +44,11 @@ Los dulces deben pasar por todos los integrantes del equipo e el menor tiempo po
 5. Cliente : soy yo 
 
 ### Cuentan con: 
-Papel craft
-Marcadores
-Hojas blancas
-Hojas iris 
-Pega stick.
+* Papel craft
+* Marcadores
+* Hojas blancas
+* Hojas iris 
+* Pega stick.
 
 ### El reto es:
 Preparar un deliciosa comida para el equipo contrario
