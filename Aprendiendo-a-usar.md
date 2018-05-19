@@ -1,29 +1,21 @@
-`=========================
-Aprendiendo a usar GitHub
-=========================
+# Primeros pasos GitHub
 
-Crear una cuenta
-----------------
+## Crear una cuenta
+ 
+***
 
 Para crear una cuenta GitHub vamos a seguir los siguientes pasos:
 
 1. Entrá a `GitHub <https://www.github.com>`_.
-
-.. image:: imagenes/github1.png
-    :scale: 60 %
-    :align: center
-
+![](https://github.com/LuchoCastillo/Conociendo-GitHub/blob/master/tutorial/data/imagenes/github1.png)
+ 
 2. Hacé clic en *Singnup and Pricing*, de la barra de herramientas de la página.
 
-.. image:: imagenes/github2.png
-    :scale: 80 %
-    :align: center
+![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github2.png)
     
 3. Ahora en *Create a free account*, para una cuenta gratuita.
 
-.. image:: imagenes/github3.png
-    :scale: 60 %
-    :align: center
+ ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github3.png)
     
 4. Finalmente, solo habrá que llenar un pequeño formulario con los siguientes datos:
     * Nombre de usuario.
@@ -31,36 +23,32 @@ Para crear una cuenta GitHub vamos a seguir los siguientes pasos:
     * Contraseña.
     * Confirmar contraseña.
 
-.. image:: imagenes/github4.png
-    :scale: 80 %
-    :align: center
+ ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github4.png)
     
 
 
-Manejo de repositorios
-----------------------
+## Manejo de repositorios
+ 
+***
+
 
 ¿Cómo crear un repositorio?
-***************************
+ 
+***
+
 
 Para crear un repositorio en GitHub, solo hay que seleccionar el botón *"Create a New Repo"*, de la barra de herramientas, habiendo entrado a `GitHub <https://www.github.com>`_ con tu cuenta:
 
-.. image:: imagenes/github5.png
-    :scale: 80 %
-    :align: center
+![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github5.png)
     
 Ahora habrá que llenar dos datos:
 
 1. Nombre del repositorio
 2. Descripción del repositorio (opcional)
-
-.. image:: imagenes/github6.png
-    :scale: 80 %
-    :align: center
-    
+3. Publico 
+ 
 ¡Listo! 
 Repositorio creado, ahora lo vas a poder ver en tu perfil.
-
 
 Crear un proyecto
 +++++++++++++++++
@@ -107,15 +95,10 @@ Colaborar en un proyecto ajeno
 
 Para colaborar en un proyecto ajeno simplemente basta con buscarlo dentro de los repositorios, y luego presionar el botón *fork*. Esto genera automaticamente una copia del mismo en tu perfil.
 
-.. image:: imagenes/github8.png
-    :scale: 80 %
-    :align: center
+ ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github8.png)
 
 Al terminar tus modificaciones podrás presionar *Pull Request* para envierselo al creador del mismo.
 
-.. image:: imagenes/github9.png
-    :scale: 80 %
-    :align: center
-    
+ ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github9.png)
 
-`
+ 
