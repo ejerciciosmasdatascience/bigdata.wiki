@@ -6,18 +6,18 @@
 
 Para crear una cuenta GitHub vamos a seguir los siguientes pasos:
 
-1. Entrá a `GitHub <https://www.github.com>`_.
+### 1. Entrá a `GitHub <https://www.github.com>`_.
 ![](https://github.com/LuchoCastillo/Conociendo-GitHub/blob/master/tutorial/data/imagenes/github1.png)
  
-2. Hacé clic en *Singnup and Pricing*, de la barra de herramientas de la página.
+### 2. Hacé clic en *Singnup and Pricing*, de la barra de herramientas de la página.
 
 ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github2.png)
     
-3. Ahora en *Create a free account*, para una cuenta gratuita.
+### 3. Ahora en *Create a free account*, para una cuenta gratuita.
 
  ![](https://github.com/LuchoCastillo/Conociendo-GitHub/raw/master/tutorial/data/imagenes/github3.png)
     
-4. Finalmente, solo habrá que llenar un pequeño formulario con los siguientes datos:
+### 4. Finalmente, solo habrá que llenar un pequeño formulario con los siguientes datos:
     * Nombre de usuario.
     * Dirección email.
     * Contraseña.
@@ -32,7 +32,7 @@ Para crear una cuenta GitHub vamos a seguir los siguientes pasos:
 ***
 
 
-¿Cómo crear un repositorio?
+##  ¿Cómo crear un repositorio?
  
 ***
 
@@ -50,8 +50,10 @@ Ahora habrá que llenar dos datos:
 ¡Listo! 
 Repositorio creado, ahora lo vas a poder ver en tu perfil.
 
-Crear un proyecto
-+++++++++++++++++
+## Crear un proyecto
+
+***
+
 
 Al crear el repositorio, inmediatamente nos va a llevar a él. Como nuestro proyecto no tiene nada en su interior, no nos va a mostrar más que una ayuda para subir archivos y proyectos.
 
@@ -72,8 +74,8 @@ Antes de seguirlos, tendrás que instalar git: ::
     sudo apt-get install git
 
 
-Subir proyecto
-++++++++++++++
+## Subir proyecto
+
 
 Para subir un proyecto ya realizado a GitHub, habrá que seguir exactamente los mismos pasos, ya que para iniciar un proyecto nuevo, habrá que subir los archivos creados y luego modificarlos en el editor de la página.
 
@@ -90,8 +92,10 @@ Es importante realizar los 3, ya que si no se ingresa un comentario, no se reali
 Para adquirir un poco más de práctica y conocer más comandos de ``git``, pueden ingresar a este `turorial <https://try.github.com/>`_ bastante práctico.
 
 
-Colaborar en un proyecto ajeno
-------------------------------
+## Colaborar en un proyecto ajeno
+
+***
+
 
 Para colaborar en un proyecto ajeno simplemente basta con buscarlo dentro de los repositorios, y luego presionar el botón *fork*. Esto genera automaticamente una copia del mismo en tu perfil.
 
