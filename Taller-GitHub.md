@@ -1,4 +1,4 @@
-# ## TALLER GIT HUB
+# TALLER GIT HUB
 
 ## 1.1	Iniciar GIT
 Git permite que grupos de personas trabajen en los mismos documentos (a menudo código) al mismo tiempo, y sin dañar su trabajo. Es un sistema de control de versiones distribuidas.
