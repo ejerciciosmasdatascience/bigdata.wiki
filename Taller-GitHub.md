@@ -40,7 +40,7 @@ Ahora a agregarlos, cuidado con los apostrofes, sin ellos esto no funciona.
 
 ## 1.8	Enviar todos los cambios 
 De acuerdo, has agregado todos los archivos de texto al área de preparación. No dude en ejecutar el estado de git para ver lo que está por cometer. Si se ve bien, ve y corre:
-### git commit -m ‘Agregue todos mis archivos aqui'
+### git commit -m "Agregue todos mis archivos aqui"
 ## 1.9	Historia
 Así que hicimos algunos commits. Ahora vamos a examinarlos para ver en qué hemos cambiado.
 Afortunadamente para nosotros, hay un registro de git. Piense en el registro de Git como un diario que recuerda todos los cambios que hemos cometido hasta ahora, en el orden en que los ejecutamos. Intente ejecutarlo ahora: 
@@ -68,8 +68,8 @@ En este caso, queremos la diferencia de nuestra confirmación más reciente, a l
  
 ## 1.14	Diferencias por etapas
 Otro gran uso de diff es observar los cambios dentro de los archivos que ya han sido organizados. Recuerde, los archivos de trabajo son archivos que le hemos dicho a git que están listos para ser ejecutados con commit.
-Usemos git add para la etapa git / prueba_2.txt, que acabo de agregar a la familia para usted.
-### git add git/ prueba_2.txt
+Usemos carpeta add para la etapa carpeta / prueba_2.txt, que acabo de agregar a la familia para usted.
+### git add carpeta/prueba_2.txt
  
 ## 1.15	Diferencias por etapas 
 Bien, ahora adelante y ejecute git diff con la opción --staged para ver los cambios que se acaban de realizar. Debería ver que se creó octodog.txt.
@@ -79,7 +79,7 @@ El uso de 'git diff' le brinda una buena visión general de los cambios que ha r
 ## 1.16	Restableciendo el escenario
 Entonces, ahora que prueba_2 es parte de la carpeta. Se va a eliminar prueba_2.txt.
 Puede eliminar archivos usando el comando git reset. Continúa y elimina git / prueba_2.txt.
-### git reset git / prueba_2.txt.
+### git reset  carpeta/prueba_2.txt
 
 ## 1.17	Deshacer
 El reinicio de git hizo un excelente trabajo al desglosar prueba_2.txt, pero notará que todavía está allí. Él ya no está más. Sería genial si pudiéramos volver a cómo estaban las cosas antes.
@@ -97,7 +97,7 @@ Puedes cambiar de ramas usando el comando git checkout <branch>. Pruébelo ahora
 ## 1.20	Eliminar archivos 
 Ahora que se esta en la versión de trabajo en común, se pueden eliminar todas las ramas utilizando el comando git rm, que no solo eliminará los archivos reales del disco, sino que también eliminará los archivos para nosotros.
 Vas a querer usar un comodín de nuevo para obtener todas las versiones en un barrido 
-### git rm '*.txt'
+### git rm *.txt
 ¿qué sucede si desea eliminar una carpeta completa? Puede usar la opción recursiva en git rm: git rm -r folder 
 Esto removerá recursivamente todas las carpetas y archivos del directorio dado.
 ## 1.21	Cambios de rama comprometidos
