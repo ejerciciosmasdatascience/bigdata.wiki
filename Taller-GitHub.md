@@ -101,8 +101,8 @@ Vas a querer usar un comodín de nuevo para obtener todas las versiones en un ba
 ¿qué sucede si desea eliminar una carpeta completa? Puede usar la opción recursiva en git rm: git rm -r folder 
 Esto removerá recursivamente todas las carpetas y archivos del directorio dado.
 ## 1.21	Cambios de rama comprometidos
-Ahora que se eliminaron todos lso archivos , se necesita confirmar estos cambios .
-### git commit -m "Eliminar todos los gatos"
+Ahora que se eliminaron todos los archivos , se necesita confirmar estos cambios .
+### git commit -m "Eliminar todos los archivos"
  
 ## 1.22	Cambiar de nuevo a maestro
 Ahora se sincroniza los cambios con el repositorio maestro
