@@ -36,7 +36,7 @@ Para almacenar nuestros cambios por etapas, ejecutamos el comando de confirmaci�
 1.7 ## Agregar todos los cambios
 Tambien se puede usar comodines si desea agregar muchos archivos del mismo tipo. Para ello en la carpeta central de git, agreguen varios archivos, por ejemplo con terminación.txt.
 Ahora a agregarlos, cuidado con los apostrofes, sin ellos esto no funciona. 
-### git### add  '*.txt'
+### git  add  *.txt
 
 ## 1.8	Enviar todos los cambios 
 De acuerdo, has agregado todos los archivos de texto al área de preparación. No dude en ejecutar el estado de git para ver lo que está por cometer. Si se ve bien, ve y corre:
