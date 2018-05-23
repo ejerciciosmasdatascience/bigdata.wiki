@@ -30,9 +30,9 @@ Si no tiene twitter puede descargar una muestra desde aqui : [Datos de Muestra](
 * clics de hashtag / hashtag clicks
 * el detalle se expande / detail expands
 ### 6.	Creamos unos campos calculados para poder tener claro en que día y hora se hicieron estos twitts
-* **DiaSemana **: Se duplica la columna de tiempo , se cambia tipo Date
-* **HoraDia **: Se duplica la columna de tiempo, se cambia a tipo Time
-* **DiayHoraPost **: Se duplica la columna de tiempo, se cambia a tipo Date/Time
+* DiaSemana*: Se duplica la columna de tiempo , se cambia tipo Date
+* HoraDia*: Se duplica la columna de tiempo, se cambia a tipo Time
+* DiayHoraPost*: Se duplica la columna de tiempo, se cambia a tipo Date/Time
 7. Se carga los datos 
 
 ***
