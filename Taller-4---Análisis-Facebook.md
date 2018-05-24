@@ -27,7 +27,9 @@ Se tiene este tipo de formato 2018-05-23T21:20:01+0000 , en donde la T separa a 
 
 * Para obtener la hora esta entre la T y el +, se hace la misma aplicación pero utilizando la opción de texto entre delimitadores, una vez finalizado convertir a tipo tiempo
 
-  ![](https://github.com/ejerciciosmasdatascience/bigdata/blob/master/fb3.1.png?raw=true)
+  ![](https://github.com/ejerciciosmasdatascience/bigdata/blob/master/fb.3.1.png?raw=true)
+
+ 
 
 ### 4. Ahora se va a acceder a la información anidada
 Se observa este tipo de datos
