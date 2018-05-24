@@ -12,7 +12,7 @@
 
 ![](https://raw.githubusercontent.com/ejerciciosmasdatascience/bigdata/master/tw3.png)
  
-Si no tiene twitter puede descargar una muestra desde aqui : [Datos de Muestra](https://github.com/ejerciciosmasdatascience/bigdata/raw/master/tweets.csv)
+Si no tiene twitter puede descargar una muestra desde aqui : [Datos de Muestra](https://github.com/ejerciciosmasdatascience/bigdata/blob/master/tweets.zip?raw=true)
 
 ### 4.Impotar resultados como un Text/ CSV en Power BI
  
