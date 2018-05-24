@@ -41,8 +41,14 @@ En esta etapa esta analizando y extrayendo los datos anidados.
  ![](https://github.com/ejerciciosmasdatascience/bigdata/blob/master/fb6.png?raw=true)
 
  
-
- 
+## Ahora su reto
+1. Representación mayor numero de comentarios por post
+2. Total de comentarios 
+3. Top de mayor comentarios y su descripción 
+4. Numero de comentarios por año
+5. Las 3 publicaciones mas antiguas
+6. Las 10 ultimas publicaciones
+7. Dos análisis libres adicionales
 
 
  
