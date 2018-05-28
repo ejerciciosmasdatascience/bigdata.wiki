@@ -42,15 +42,19 @@ En esta etapa esta analizando y extrayendo los datos anidados.
 
  
 ## Ahora su reto
-1. Representación mayor numero de comentarios por post
-2. Total de comentarios 
-3. Top de mayor comentarios y su descripción 
-4. Numero de comentarios por año
+1. Representación mayor numero de comentarios por post o likes
+2. Total de comentarios/likes 
+3. Top de mayor comentarios/likes y su descripción 
+4. Numero de comentarios/likes por año
 5. Las 3 publicaciones mas antiguas
 6. Las 10 ultimas publicaciones
 7. Dos análisis libres adicionales
 
+***
 
+Puede descargar el siguiente modelo de ejemplo con la información cargada de real madrid, compensar y powerbi
+
+[Ejemplo modelo Facebook](https://github.com/ejerciciosmasdatascience/bigdata/blob/master/ejemplo%20facebook.pbix?raw=true)
  
 
 
