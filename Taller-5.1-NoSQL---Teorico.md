@@ -2,6 +2,9 @@
 
 ## Almacenamiento de datos 
 
+**Responder este quiz en el siguiente enlace**
+[Taller](https://forms.office.com/Pages/ResponsePage.aspx?id=43yj1F3nM0OzfsmPSxw-v-InVU3MkitFgpRfjuJ7zfxURjA1NVM1N0kyMDY1NjIzM0paUVJBTzlIOS4u)
+
 ### Caso 1
 La empresa de seguridad Patico necesita almacenar una gran cantidad de archivos del circuito cerrado de televisión. Debido a la baja calidad del video, todos los archivos serán procesados, uno después de otro, utilizando una biblioteca de software de mejoramiento de video. ¿Qué tipo de dispositivo de almacenamiento se puede utilizar para garantizar la máxima capacidad de procesamiento de lectura y un procesamiento rápido de los archivos de video? 
 
