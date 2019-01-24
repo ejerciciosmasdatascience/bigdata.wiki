@@ -95,6 +95,14 @@ Debido a que los años vienen anidados como columnas (1961, 1962,...)  es necesa
 
 * Se realiza la relación entre las tablas por los campos Country Code y Alpha-3 code 
 
+## 8. Conexión a base de datos SQL
+
+
+*Servidor*: masds.database.windows.net 
+*Usuario*: consulta
+*Contraseña*: 11Colombia? 
+
+* Se accede a la información de la tabla dbo.informacion_paises y realice el mismo procedimiento de integración de los datos como se realizo con NoSQL
 
 ***
 
