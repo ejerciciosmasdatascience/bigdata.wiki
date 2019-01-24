@@ -97,11 +97,11 @@ Debido a que los años vienen anidados como columnas (1961, 1962,...)  es necesa
 
 ## 8. Conexión a base de datos SQL
 
+De igual forma vamos a proceder a ingresar a la basa de datos estructurada para integrar la información de los paises. 
 
-*Servidor*: masds.database.windows.net 
-*Usuario*: consulta
-*Contraseña*: 11Colombia? 
-
+* Servidor: masds.database.windows.net 
+* Usuario: consulta
+* Contraseña: 11Colombia? 
 * Se accede a la información de la tabla dbo.informacion_paises y realice el mismo procedimiento de integración de los datos como se realizo con NoSQL
 
 ***
